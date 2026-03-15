@@ -44,7 +44,9 @@ struct ContentView: View {
 
                 Text("Time Remaining: \(timeRemaining)s")
                     .font(.headline)
-                    .foregroundColor(.orange)
+                    .padding(10)
+                    .background(Color.orange.opacity(0.2))
+                    .clipShape(RoundedRectangle(cornerRadius:10))
 
                 HStack(spacing: 20) {
                     Button(action: {
