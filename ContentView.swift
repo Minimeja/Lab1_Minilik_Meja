@@ -46,7 +46,7 @@ struct ContentView: View {
                     .font(.headline)
                     .padding(10)
                     .background(Color.orange.opacity(0.2))
-                    .clipShape(RoundedRectangle(cornerRadius:10))
+                    .clipShape(RoundedRectangle(cornerRadius: 10))
 
                 HStack(spacing: 20) {
                     Button(action: {
@@ -99,6 +99,10 @@ struct ContentView: View {
                 .frame(height: 100)
 
                 VStack(spacing: 10) {
+                    Text("Score Board")
+                        .font(.title3)
+                        .fontWeight(.bold)
+
                     Text("Correct Answers: \(correctAnswers)")
                         .font(.headline)
 
