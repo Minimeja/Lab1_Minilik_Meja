@@ -93,7 +93,8 @@ struct ContentView: View {
                     }
 
                     Text(feedbackMessage)
-                        .font(.headline)
+                        .font(.title2)
+                        .fontWeight(.bold)
                         .foregroundColor(feedbackColor)
                 }
                 .frame(height: 100)
@@ -101,16 +102,19 @@ struct ContentView: View {
                 VStack(spacing: 10) {
                     Text("Score Board")
                         .font(.title3)
-                        .fontWeight(.bold)
+                        .foregroundColor(.bold)
 
                     Text("Correct Answers: \(correctAnswers)")
                         .font(.headline)
+                        .fontWeight(.green)
 
                     Text("Wrong Answers: \(wrongAnswers)")
                         .font(.headline)
+                        .foregroundColor(.red)
 
                     Text("Total Attempts: \(totalAttempts)")
                         .font(.headline)
+                        
                 }
                 .padding()
                 .frame(maxWidth: .infinity)
