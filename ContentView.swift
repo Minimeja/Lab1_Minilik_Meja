@@ -15,6 +15,7 @@ struct ContentView: View {
     @State private var showWrongIcon: Bool = false
 
     @State private var showResultDialog: Bool = false
+    @State private var buttonsDisabled: Bool = false
 
     var body: some View {
         ZStack {
@@ -58,6 +59,7 @@ struct ContentView: View {
                             .foregroundColor(.white)
                             .clipShape(RoundedRectangle(cornerRadius: 15))
                     }
+                    .disabled(buttonsDisabled)
 
                     Button(action: {
                         checkAnswer(userThinksPrime: false)
@@ -71,6 +73,7 @@ struct ContentView: View {
                             .foregroundColor(.white)
                             .clipShape(RoundedRectangle(cornerRadius: 15))
                     }
+                    .disabled(buttonsDisabled)
                 }
                 .padding(.horizontal)
 
@@ -153,6 +156,7 @@ struct ContentView: View {
     }
 
     func checkAnswer(userThinksPrime: Bool) {
+        buttonsDisabled = true
         let actualPrime = isPrime(currentNumber)
 
         if userThinksPrime == actualPrime {
@@ -174,6 +178,7 @@ struct ContentView: View {
     }
 
     func handleTimeOut() {
+        buttonsDisabled = true
         wrongAnswers += 1
         totalAttempts += 1
         feedbackMessage = "Time's up!"
@@ -204,6 +209,7 @@ struct ContentView: View {
         feedbackColor = .clear
         showCorrectIcon = false
         showWrongIcon = false
+        buttonsDisabled = false
     }
 
     func startTimer() {
