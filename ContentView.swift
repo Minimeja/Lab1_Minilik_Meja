@@ -79,7 +79,7 @@ struct ContentView: View {
                 }
                 .padding(.horizontal)
 
-                VStack(spacing: 10) {
+                VStack(spacing: 12) {
                     if showCorrectIcon {
                         Image(systemName: "checkmark.circle.fill")
                             .font(.system(size: 65))
