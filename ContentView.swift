@@ -222,6 +222,7 @@ struct ContentView: View {
         buttonsDisabled = false
     }
 
+    // Starts a 5-second countdown for each question
     func startTimer() {
         timeRemaining = 5
         timer = Timer.scheduledTimer(withTimeInterval: 1.0, repeats: true) { _ in
