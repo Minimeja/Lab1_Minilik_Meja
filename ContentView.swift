@@ -45,7 +45,7 @@ struct ContentView: View {
                 Text("Time Remaining: \(timeRemaining)s")
                     .font(.headline)
                     .padding(10)
-                    .background(Color.orange.opacity(0.2))
+                    .background(Color.orange.opacity(0.25))
                     .clipShape(RoundedRectangle(cornerRadius: 10))
 
                 HStack(spacing: 20) {
