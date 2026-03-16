@@ -26,7 +26,7 @@ struct ContentView: View {
             )
             .ignoresSafeArea()
 
-            VStack(spacing: 25) {
+            VStack(spacing: 24) {
                 Text("Prime Number Game")
                     .font(.largeTitle)
                     .fontWeight(.bold)
