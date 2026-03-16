@@ -109,6 +109,7 @@ struct ContentView: View {
 
                     Text("Wrong Answers: \(wrongAnswers)")
                         .font(.headline)
+                        .foregroundColor(.red)
 
                     Text("Total Attempts: \(totalAttempts)")
                         .font(.headline)
