@@ -94,6 +94,7 @@ struct ContentView: View {
 
                     Text(feedbackMessage)
                         .font(.headline)
+                        .fontWeight(.bold)
                         .foregroundColor(feedbackColor)
                 }
                 .frame(height: 100)
