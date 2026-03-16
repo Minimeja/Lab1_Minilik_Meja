@@ -136,7 +136,7 @@ struct ContentView: View {
                 resetRoundIfNeeded()
             }
         } message: {
-            Text("Correct: \(correctAnswers)\nWrong: \(wrongAnswers)")
+            Text("Correct Answers: \(correctAnswers)\nWrong Answers: \(wrongAnswers)")
         }
     }
 
