@@ -99,7 +99,7 @@ struct ContentView: View {
                 }
                 .frame(height: 100)
 
-                VStack(spacing: 10) {
+                VStack(spacing: 12) {
                     Text("Score Board")
                         .font(.title3)
                         .fontWeight(.bold)
