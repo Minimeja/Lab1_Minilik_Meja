@@ -40,7 +40,7 @@ struct ContentView: View {
                     .frame(width: 220, height: 220)
                     .background(Color.white)
                     .clipShape(RoundedRectangle(cornerRadius: 25))
-                    .shadow(radius: 8)
+                    .shadow(radius: 10)
 
                 Text("Time Remaining: \(timeRemaining)s")
                     .font(.headline)
