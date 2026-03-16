@@ -140,6 +140,7 @@ struct ContentView: View {
         }
     }
 
+    // Checks whether the displayed number is prime
     func isPrime(_ number: Int) -> Bool {
         if number < 2 {
             return false
