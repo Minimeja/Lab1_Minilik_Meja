@@ -186,7 +186,7 @@ struct ContentView: View {
         totalAttempts += 1
         handleAttemptCompletion()
     }
-
+    // Records a wrong answer when the user does not respond in time
     func handleTimeOut() {
         buttonsDisabled = true
         wrongAnswers += 1
