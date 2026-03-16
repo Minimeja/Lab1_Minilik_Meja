@@ -48,7 +48,7 @@ struct ContentView: View {
                     .background(Color.orange.opacity(0.25))
                     .clipShape(RoundedRectangle(cornerRadius: 10))
 
-                HStack(spacing: 20) {
+                HStack(spacing: 18) {
                     Button(action: {
                         checkAnswer(userThinksPrime: true)
                     }) {
