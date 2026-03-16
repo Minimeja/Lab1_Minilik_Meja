@@ -82,13 +82,13 @@ struct ContentView: View {
                 VStack(spacing: 10) {
                     if showCorrectIcon {
                         Image(systemName: "checkmark.circle.fill")
-                            .font(.system(size: 60))
+                            .font(.system(size: 65))
                             .foregroundColor(.green)
                     }
 
                     if showWrongIcon {
                         Image(systemName: "xmark.circle.fill")
-                            .font(.system(size: 60))
+                            .font(.system(size: 65))
                             .foregroundColor(.red)
                     }
 
