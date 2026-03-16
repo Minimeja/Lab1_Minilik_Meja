@@ -102,9 +102,10 @@ struct ContentView: View {
                     Text("Score Board")
                         .font(.title3)
                         .fontWeight(.bold)
-                        
+
                     Text("Correct Answers: \(correctAnswers)")
                         .font(.headline)
+                        .foregroundColor(.green)
 
                     Text("Wrong Answers: \(wrongAnswers)")
                         .font(.headline)
